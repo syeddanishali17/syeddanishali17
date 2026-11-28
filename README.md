@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="media/banner.png" width="100%" alt="Hi, I'm Danish. Electrical engineering, MSc at Technische Universität Wien, data and supply chain" />
+<img src="media/banner.png" width="100%" alt="Hi, I'm Danish. Electrical engineering, MSc at Technische Universität Wien, signals and data" />
 
 <a href="https://github.com/syeddanishali17">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F5A3E&center=true&vCenter=true&width=680&lines=I+build+tested%2C+useful+Python+tools;Signals+%C3%97+Routing+%C3%97+Stock+levels;MSc+%40+Technische+Universit%C3%A4t+Wien;Open+to+engineering%2C+data+and+supply+chain+roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F5A3E&center=true&vCenter=true&width=680&lines=MSc+%40+Technische+Universit%C3%A4t+Wien;I+build+tested%2C+useful+Python+tools;Signals+%C3%97+Sensors+%C3%97+Optimisation;Open+to+engineering+and+data+roles" alt="Typing SVG" />
 </a>
 
 <p>
@@ -14,8 +14,8 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Studying-MSc%20%40%20TU%20Wien-1E4A3B?style=flat-square&labelColor=0F2A20" alt="Studying at Technische Universität Wien" />
-  <img src="https://img.shields.io/badge/Open%20to-Engineering%2C%20data%20%26%20supply%20chain%20roles-2F5A3E?style=flat-square&labelColor=0F2A20" alt="Open to roles" />
+  <img src="https://img.shields.io/badge/Studying-MSc%20%40%20Technische%20Universit%C3%A4t%20Wien-1E4A3B?style=flat-square&labelColor=0F2A20" alt="Studying at Technische Universität Wien" />
+  <img src="https://img.shields.io/badge/Open%20to-Engineering%20%26%20data%20roles-2F5A3E?style=flat-square&labelColor=0F2A20" alt="Open to roles" />
   <img src="https://img.shields.io/badge/Based%20in-Vienna-3E6B4F?style=flat-square&labelColor=0F2A20" alt="Based in Vienna" />
 </p>
 
@@ -26,11 +26,10 @@
 ## About me
 
 Electrical engineer, now doing my MSc in Information and Communication Engineering at **Technische Universität Wien**.
-I build tools that turn messy engineering and operations problems into decisions you can check, right where **signals, data and supply chains** meet.
+I build tools that turn messy engineering problems into decisions you can check, right where **signals, sensors and data** meet.
 
 <img src="media/dot.svg" height="10" alt="" /> &nbsp;Started on a factory floor at **Mondelēz** (LU Biscuits), tracking why production lines stopped and how to keep them running<br/>
-<img src="media/dot.svg" height="10" alt="" /> &nbsp;Then product and supply chain work: dark stores and delivery zones at **Airlift**, seller logistics in five markets at **Alibaba (Daraz)**<br/>
-<img src="media/dot.svg" height="10" alt="" /> &nbsp;**MS in Supply Chain and Retail Management** at LUMS, with a thesis on routing warehouse workers using MILP<br/>
+<img src="media/dot.svg" height="10" alt="" /> &nbsp;Then product and operations roles at **Airlift** and **Alibaba (Daraz)**, turning messy data into requirements engineering teams could build<br/>
 <img src="media/dot.svg" height="10" alt="" /> &nbsp;I test everything against something simpler, and I label synthetic data as synthetic<br/>
 <img src="media/dot.svg" height="10" alt="" /> &nbsp;English (C1) · German (A1, learning)
 
